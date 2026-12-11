@@ -1,0 +1,22 @@
+digraph Scanner {
+    rankdir=TB;
+    node [shape=box];
+
+    Basla [shape=oval];
+    Dosya [label="Girdi soyasini oku"];
+    Tara  [label="SQLi ve XSS kontrolu"];
+    Karar [label="Supheli girdi var mi?"];
+    Bulgu [label="Bulguyu kaydet"];
+    Temiz [label="Temiz olarak isaretle"];
+    Rapor [label="JSON raporu olustur"];
+    Bitir [shape=oval];
+
+    Basla -> Dosya;
+    Dosya -> Tara;
+    Tara  -> Karar;
+    Karar -> Bulgu [label="Evet"];
+    Karar -> Temiz [label="Hayir"];
+    Bulgu -> Rapor;
+    Temiz -> Rapor;
+    Rapor -> Bitir;
+}
