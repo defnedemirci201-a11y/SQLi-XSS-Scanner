@@ -1,0 +1,15 @@
+username=defne
+email=defne@example.com
+message=Merhaba
+username=admin'
+username=admin--
+message=<script>alert(1)</script>
+name=Ahmet
+message=javascript:alert(1)
+city=Ankara
+message=Tesekkurler
+username=admin'--
+message=<SCRIPT>Merhaba</SCRIPT>
+name=O'Connor
+message=Bugun hava guzel
+message=<script type="text/javascript">test</script>
